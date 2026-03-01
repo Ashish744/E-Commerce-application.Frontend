@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini E-Commerce App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--  NAVBAR  -->
+
+  <div class="navbar">
+    <h2>MY Store  (<span id="cartCount">0</span>)</h2>
+
+    <div class="controls">
+      
+      <select id="categoryFilter"  >
+        <option value="all">Search:</option>
+        <option value="electronics">Electronics</option>
+        <option value="jewelery">Jewelery</option>
+        <option value="men's clothing">Men's Clothing</option>
+        <option value="women's clothing">Women's Clothing</option>
+      </select>
+    </div>
+  </div>
+
+ <!-- productList -->
+
+  <div id="productList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
